@@ -5,8 +5,8 @@ description = "Fan out Claude Agent SDK workers to update dependencies and fix D
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "claude-agent-sdk>=0.2.194",
-    "python-dotenv>=1.2.4",
+    "claude-agent-sdk>=0.2.205",
+    "python-dotenv>=1.2.5",
     "pyyaml>=6.0.5",
 ]
 
@@ -16,7 +16,7 @@ github-update = "github_update.cli:main"
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
-    "ruff>=0.17.7",
+    "ruff>=0.17.8",
 ]
 
 [build-system]
